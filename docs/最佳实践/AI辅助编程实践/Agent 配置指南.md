@@ -32,6 +32,21 @@
     - handoff：换一个会话窗口继续任务
     - improve-codebase-architecture：用来尝试升级整体的代码架构
 
+- skills 管理：
+
+  ```bash
+  # 查看当前已装 skills
+  npx skills@latest list
+
+  # 检查更新
+  npx skills@latest check
+
+  # 更新全部 skills
+  npx skills@latest update -g -y
+  ```
+
+
+
 ### Plugins:
 
 - 基础
