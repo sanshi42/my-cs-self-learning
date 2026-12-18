@@ -30,13 +30,6 @@
 - Pydantic
 - sqlmodel
 
-**可观测性**
-
-- Prometheus
-  - prometheus-client
-  - prometheus-fastapi-instrumentator
-- Grafana
-
 ### 2、风格
 
 | 配置        | 值                                                   | 说明                                          |
@@ -74,9 +67,22 @@ git status --short
     $grill-me 请帮我中文化当前项目的注释
     ```
 
-**3. 敏捷开发框架**
+**3. 使用开发工作流**
 
-参照： [Agent 敏捷开发框架最佳实践.md](Agent 敏捷开发框架最佳实践.md)
+- 简单开发或快速开发：
+
+  ```bash
+  grill-with-docs（或 /grill） -> implement
+  # 也可以直接使用计划模式。我没有比较过这两者的好坏，总体而言如果相信模型的性能的话，可以直接使用计划模式。
+  ```
+
+- 完整开发（速度会比较慢，如果对于速度过于敏感，还是不要使用了）
+
+  ```markdown
+  grill-with-docs → to-spec → to-tickets → implement → code-review
+  ```
+
+  
 
 ### 4、测试相关
 
